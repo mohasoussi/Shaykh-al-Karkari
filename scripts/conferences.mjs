@@ -136,7 +136,7 @@ const HUB = {
     h1a: "مقالات عن المحاضرات", lede_a: "تقارير عن محاضرات وموائد مستديرة وفعاليات شارك فيها الشيخ. (المقالات بالفرنسية.)", lire: "اقرأ المقال (بالفرنسية)", title_a: "مقالات عن المحاضرات — الشيخ محمد فوزي الكركري" },
 };
 const ALB = JSON.parse(fs.readFileSync("scripts/albums.json", "utf8"));
-const EV = ALB.filter((a) => a.corps || a.article);
+const EV = ALB.filter((a) => (a.corps || a.article) && !a.sansConference);
 const enveloppe = (code, title, desc, body, page) => `<!doctype html>
 <html lang="${code}"${code === "ar" ? ' dir="rtl"' : ""}>
 <head>
