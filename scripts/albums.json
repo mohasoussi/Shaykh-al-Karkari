@@ -1,5 +1,134 @@
 [
  {
+  "id": "assises-fraternelles-ce-qui-nous-unit",
+  "article": "assises-fraternelles-ce-qui-nous-unit",
+  "titre": {
+   "fr": "Assises fraternelles : ce qui nous unit — Les Compagnons",
+   "en": "Fraternal Assizes: What Unites Us — Les Compagnons",
+   "ar": "الملتقى الأخوي: ما يجمعنا — Les Compagnons"
+  },
+  "texte": {
+   "fr": "Une rencontre interreligieuse autour de la fraternité et de la paix : « Celui qui connaît sa nafs connaît son Seigneur. »",
+   "en": "An interfaith gathering on fraternity and peace: “Whoever knows his nafs knows his Lord.”",
+   "ar": "لقاء بين الأديان حول الأخوّة والسلام: «من عرف نفسه فقد عرف ربّه»."
+  },
+  "photos": [
+   {
+    "f": "assises-3",
+    "alt": {
+     "fr": "Le Shaykh prenant la parole au centre de la table, entouré des autres intervenants",
+     "en": "The Shaykh speaking at the center of the table, surrounded by the other speakers",
+     "ar": "الشيخ يتحدث في وسط المنصّة محاطًا بالمتحدثين الآخرين"
+    }
+   },
+   {
+    "f": "assises-1",
+    "alt": {
+     "fr": "Les intervenants à la table, devant le fond « Les Compagnons » : la rabbanit Myriam Ackermann-Sommer, Mouhamadou Ndiaye, le Shaykh, Alain Krief et le père Thierry Vernet",
+     "en": "The speakers at the table in front of the “Les Compagnons” backdrop: Rabbanit Myriam Ackermann-Sommer, Mouhamadou Ndiaye, the Shaykh, Alain Krief and Father Thierry Vernet",
+     "ar": "المتحدثون على المنصّة أمام لوحة «Les Compagnons»: الحاخامة ميريام أكرمان-سومر، ومحمدو انداي، والشيخ، وآلان كريف، والأب تييري فيرنيه"
+    }
+   },
+   {
+    "f": "assises-5",
+    "alt": {
+     "fr": "Le Shaykh, la main levée, développant sa réflexion devant le micro",
+     "en": "The Shaykh, hand raised, developing his reflection at the microphone",
+     "ar": "الشيخ رافعًا يده وهو يعرض تأمله أمام الميكروفون"
+    }
+   },
+   {
+    "f": "assises-6",
+    "alt": {
+     "fr": "La rabbanit Myriam Ackermann-Sommer et Mouhamadou Ndiaye, assis à la table des intervenants",
+     "en": "Rabbanit Myriam Ackermann-Sommer and Mouhamadou Ndiaye, seated at the speakers’ table",
+     "ar": "الحاخامة ميريام أكرمان-سومر ومحمدو انداي جالسَين إلى منصّة المتحدثين"
+    }
+   },
+   {
+    "f": "assises-2",
+    "alt": {
+     "fr": "La salle comble pendant la rencontre, vue depuis le fond",
+     "en": "The packed room during the gathering, seen from the back",
+     "ar": "القاعة الغاصّة بالحضور أثناء اللقاء، من آخرها"
+    }
+   },
+   {
+    "f": "assises-4",
+    "alt": {
+     "fr": "Le public attentif face aux intervenants",
+     "en": "The attentive audience facing the speakers",
+     "ar": "الجمهور المنصت أمام المتحدثين"
+    }
+   },
+   {
+    "f": "assises-14",
+    "alt": {
+     "fr": "Vue de la salle : le public face à la table des intervenants",
+     "en": "View of the room: the audience facing the speakers’ table",
+     "ar": "منظر للقاعة: الجمهور أمام منصّة المتحدثين"
+    }
+   },
+   {
+    "f": "assises-7",
+    "alt": {
+     "fr": "Un moment musical : flûte et guitare devant les intervenants",
+     "en": "A musical moment: flute and guitar in front of the speakers",
+     "ar": "لحظة موسيقية: ناي وغيتار أمام المتحدثين"
+    }
+   },
+   {
+    "f": "assises-8",
+    "alt": {
+     "fr": "Un guitariste et une chanteuse pendant l’intermède musical",
+     "en": "A guitarist and a singer during the musical interlude",
+     "ar": "عازف غيتار ومغنية خلال الفقرة الموسيقية"
+    }
+   },
+   {
+    "f": "assises-9",
+    "alt": {
+     "fr": "Photo de groupe des intervenants et invités devant le fond de la rencontre",
+     "en": "Group photo of the speakers and guests in front of the event backdrop",
+     "ar": "صورة جماعية للمتحدثين والضيوف أمام لوحة اللقاء"
+    }
+   },
+   {
+    "f": "assises-10",
+    "alt": {
+     "fr": "Photo de groupe avec de jeunes participants autour du Shaykh et des intervenants",
+     "en": "Group photo with young participants around the Shaykh and the speakers",
+     "ar": "صورة جماعية مع شبّان مشاركين حول الشيخ والمتحدثين"
+    }
+   },
+   {
+    "f": "assises-11",
+    "alt": {
+     "fr": "Le Shaykh entouré de plusieurs participants, dans une pose fraternelle",
+     "en": "The Shaykh surrounded by several participants in a fraternal pose",
+     "ar": "الشيخ محاطًا بعدد من المشاركين في وقفة أخوية"
+    }
+   },
+   {
+    "f": "assises-12",
+    "alt": {
+     "fr": "Le Shaykh devant le fond « Les Compagnons – Festival des fraternités »",
+     "en": "The Shaykh in front of the “Les Compagnons – Festival of Fraternities” backdrop",
+     "ar": "الشيخ أمام لوحة «Les Compagnons – مهرجان الأخوّات»"
+    }
+   },
+   {
+    "f": "assises-13",
+    "alt": {
+     "fr": "Le Shaykh devant l’affiche des « Assises fraternelles »",
+     "en": "The Shaykh in front of the “Fraternal Assizes” banner",
+     "ar": "الشيخ أمام لافتة «الملتقى الأخوي»"
+    }
+   }
+  ],
+  "rubrique": "galerie"
+ },
+ {
   "id": "retraite-spirituelle-chamonix",
   "article": "retraite-spirituelle-chamonix",
   "sansConference": true,

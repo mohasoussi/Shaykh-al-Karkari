@@ -121,6 +121,7 @@ T = {
 "revue-de-presse-etats-unis": ("Press Review: Shaykh Mohamed Faouzi al-Karkari’s Journey to the United States", "مراجعة صحفية: رحلة الشيخ محمد فوزي الكركري إلى الولايات المتحدة"),
 "revue-de-presse-chicago-denver": ("Press Review: Shaykh Mohamed Faouzi al-Karkari in Chicago and Denver", "مراجعة صحفية: الشيخ محمد فوزي الكركري في شيكاغو ودنفر"),
 "retraite-spirituelle-chamonix": ("Spiritual Retreat in Chamonix: Four Days with Shaykh Sidi Mohamed Faouzi al-Karkari, Between Spirituality, Mountains and Fraternity", "خلوة روحية في شاموني: أربعة أيام بصحبة الشيخ سيدي محمد فوزي الكركري، بين الروحانية والجبل والأخوّة"),
+"assises-fraternelles-ce-qui-nous-unit": ("Shaykh Mohamed Faouzi Al-Karkari Invited to the “Fraternal Assizes: What Unites Us”", "الشيخ محمد فوزي الكركري مدعوًّا إلى «الملتقى الأخوي: ما يجمعنا»"),
 }
 json.dump(T, open("scripts/titres-traduits.json", "w"), ensure_ascii=False, indent=1)
 print(len(T), "titres")
